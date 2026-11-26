@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Theetraikhun Ruayaree (ธีร์ตรัยคุญช์ รวยอารี) | Portfolio</title>
+<meta name="description" content="พอร์ตโฟลิโอของ ธีร์ตรัยคุญช์ รวยอารี (Theetraikhun Ruayaree) — ผลงานด้าน AI, Chatbot, หุ่นยนต์ และระบบสมองกลฝังตัว งานวิจัยระดับนานาชาติและรางวัลการแข่งขันหุ่นยนต์ระดับชาติ">
+
+<!-- ===== SEO: บอก Google ว่าหน้านี้คือ "ที่อยู่จริง" ของเนื้อหานี้ =====
+     กันกรณีมีคนลิงก์มาแบบ /index.html หรือมี ?อะไรต่อท้าย แล้ว Google นับเป็นคนละหน้า
+     ⚠️ ทุกหน้าต้องชี้มาที่ URL ของ "ตัวเอง" ห้ามก๊อป URL ข้ามหน้ากัน
+     ⚠️ project.html ตั้งใจไม่ใส่ เพราะหน้านั้นใช้ ?slug= แยกเป็นหลายผลงาน
+        ถ้าใส่ canonical ไป ทุกผลงานจะถูกยุบรวมเหลือหน้าเดียวในสายตา Google -->
+<link rel="canonical" href="https://th3trx4np.github.io/Theetraikhun_Portfolio/">
+
+<!-- ===== การ์ดพรีวิวตอนแชร์ลิงก์ (LINE / Facebook / Messenger / X) =====
+     รูปการ์ดอยู่ที่ images/og-card.png (1200x630)
+     ⚠️ og:image กับ og:url ต้องเป็น URL เต็มเสมอ ใส่ path สั้นๆ อย่าง "images/..." ไม่ได้
+        ถ้าย้ายเว็บไปโดเมนอื่น ต้องแก้ URL ในบล็อกนี้ให้ครบทั้ง 4 ไฟล์ .html -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Theetraikhun Ruayaree">
+<meta property="og:locale" content="th_TH">
+<meta property="og:url" content="https://th3trx4np.github.io/Theetraikhun_Portfolio/">
+<meta property="og:title" content="Theetraikhun Ruayaree — Portfolio">
+<meta property="og:description" content="นักพัฒนา AI, Chatbot และหุ่นยนต์อัตโนมัติ · ผลงานวิจัยระดับนานาชาติและรางวัลการแข่งขันหุ่นยนต์ระดับชาติ">
+<meta property="og:image" content="https://th3trx4np.github.io/Theetraikhun_Portfolio/images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Theetraikhun Ruayaree">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Theetraikhun Ruayaree — Portfolio">
+<meta name="twitter:description" content="นักพัฒนา AI, Chatbot และหุ่นยนต์อัตโนมัติ · ผลงานวิจัยระดับนานาชาติและรางวัลการแข่งขันหุ่นยนต์ระดับชาติ">
+<meta name="twitter:image" content="https://th3trx4np.github.io/Theetraikhun_Portfolio/images/og-card.png">
+<meta name="theme-color" content="#0a0a0a">
+
+<!-- ===== ไอคอนเว็บ (favicon) =====
+     ⚠️ ห้ามกลับไปใช้ href="data:image/svg+xml,..." อีก
+        เบราว์เซอร์แสดงได้ก็จริง แต่ **Google ไม่รองรับ** พอบอตอ่านไม่ได้
+        มันจะเอารูปลูกโลกสีฟ้าธรรมดามาแปะแทนในผลค้นหา (เคยเป็นมาแล้ว)
+        ต้องเป็นไฟล์รูปจริงที่มี URL จริงเท่านั้น
+     ไฟล์พวกนี้สร้างจากสคริปต์ ถ้าจะเปลี่ยนลาย ต้องสร้างใหม่ให้ครบทุกขนาด -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=20">
+
+<!-- ===== ข้อมูลตัวตนแบบที่ Google อ่านเข้าใจ (JSON-LD / schema.org) =====
+     ก้อนนี้ไม่แสดงบนหน้าเว็บ คนเข้าเว็บมองไม่เห็น มีไว้ให้ Google อ่านอย่างเดียว
+     หน้าที่ของมันคือบอกว่า "เว็บนี้เป็นของคนชื่อนี้" ไม่ใช่แค่หน้าเว็บลอยๆ
+     ทำให้เวลาใครค้นชื่อ Google มั่นใจว่าตรงกับเว็บนี้จริง
+
+     ⚠️ ถ้าแก้ ต้องเป็น JSON ที่ถูกไวยากรณ์เป๊ะ — ลืมคอมมา หรือใส่คอมมาเกินท้ายบรรทัดสุดท้าย
+        Google จะทิ้งทั้งก้อนเงียบๆ ไม่มี error เตือน ตรวจได้ที่ search.google.com/test/rich-results
+     ⚠️ ห้ามใส่เครื่องหมาย " ในข้อความ ถ้าจำเป็นให้ใช้ \" -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Theetraikhun Ruayaree",
+  "alternateName": ["ธีร์ตรัยคุญช์ รวยอารี", "Mr. Theetraikhun Ruayaree"],
+  "url": "https://th3trx4np.github.io/Theetraikhun_Portfolio/",
+  "image": "https://th3trx4np.github.io/Theetraikhun_Portfolio/images/og-card.png",
+  "description": "นักเรียนมัธยมสายหุ่นยนต์ AI และวิศวกรรม มีผลงานวิจัยระดับนานาชาติและรางวัลการแข่งขันหุ่นยนต์ระดับชาติ",
+  "jobTitle": "Student — AI, Robotics & Embedded Systems",
+  "nationality": "Thai",
+  "knowsLanguage": ["th", "en", "de"],
+  "knowsAbout": [
+    "Artificial Intelligence",
+    "Chatbot",
+    "Retrieval-Augmented Generation",
+    "Robotics",
+    "Embedded Systems",
+    "3D Printing"
+  ],
+  "sameAs": [
+    "https://orcid.org/0009-0005-9931-9015",
+    "https://github.com/th3trx4np",
+    "https://instagram.com/th3trx4np"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "https://orcid.org/0009-0005-9931-9015"
+  },
+  "mainEntityOfPage": "https://th3trx4np.github.io/Theetraikhun_Portfolio/"
+}
+</script>
+
+<!-- ===== บอก Google ว่า "ชื่อเว็บ" นี้คืออะไร =====
+     เดิม Google เดาชื่อเว็บเองเป็น "GitHub Pages documentation" (เพราะเว็บอยู่บนโดเมน github.io
+     ที่แชร์กับคนทั้งโลก) ซึ่งขึ้นเป็นบรรทัดบนสุดของผลค้นหา ดูเหมือนไม่ใช่เว็บของเรา
+     ก้อนนี้คือสัญญาณที่ Google ใช้ตัดสินชื่อเว็บ แต่ **ไม่การันตี** ว่ามันจะเชื่อเรา
+     ถ้าอยากคุมชื่อเว็บได้ 100% ต้องมีโดเมนของตัวเอง -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Theetraikhun Ruayaree",
+  "alternateName": "ธีร์ตรัยคุญช์ รวยอารี",
+  "url": "https://th3trx4np.github.io/Theetraikhun_Portfolio/"
+}
+</script>
+</head>
+<body>
+
+<!-- ม่านเปลี่ยนหน้า — เปิดหน้ามาม่านจะจางหายเอง / กดลิงก์แล้วม่านจะกลับมาก่อนเปลี่ยนหน้า -->
+<div class="page-curtain"></div>
+
+<!-- ===== Navbar ===== -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner container">
+    <a href="index.html" class="navbar__brand">
+      <span class="logo-mark">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor">
+          <path d="M24 4L42 14V34L24 44L6 34V14L24 4Z" stroke-width="2"/>
+          <path d="M24 4V24M24 24L42 14M24 24L6 14M24 24V44" stroke-width="2"/>
+        </svg>
+      </span>
+    THEETRAIKHUN
+    </a>
+    <nav class="navbar__nav" id="navMenu">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="about.html" class="nav-link">My Profile</a>
+      <a href="portfolio.html" class="nav-link">Hall of Frame</a>
+    </nav>
+    <button class="navbar__toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- ===== Hero split block: name + photo ===== -->
+  <section class="split-block">
+    <!-- แต่ละบรรทัดของชื่อถูกครอบด้วย .line-mask (กรอบซ่อน) เพื่อให้ตัวหนังสือเลื่อนขึ้น
+         มาจากใต้เส้นทีละบรรทัด — อนิเมชันทั้งหมดทำด้วย CSS ล้วน ไม่ต้องใช้ JS
+         ถ้าจะแก้ข้อความชื่อ ให้แก้ข้างใน <span class="line-lg"> โดยคงโครง .line-mask ไว้ -->
+    <div class="split-block__panel hero-panel">
+      <span class="logo-mark hero-panel__logo">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor">
+          <path d="M24 4L42 14V34L24 44L6 34V14L24 4Z" stroke-width="2"/>
+          <path d="M24 4V24M24 24L42 14M24 24L6 14M24 24V44" stroke-width="2"/>
+        </svg>
+      </span>
+      <h1 class="hero-panel__name">
+        <span class="line-mask"><span class="line-lg">Mr.</span></span>
+        <span class="line-mask"><span class="line-lg">Theetraikhun</span></span>
+        <span class="line-mask"><span class="line-lg">Ruayaree</span></span>
+      </h1>
+    </div>
+    <div class="split-block__media reveal">
+      <img src="images/Home.jpg" alt="ธีร์ตรัยคุญช์ รวยอารี (Theetraikhun Ruayaree)">
+    </div>
+  </section>
+
+  <!-- ===== Preview block: My Profile ===== -->
+  <section class="split-block">
+    <div class="split-block__media reveal">
+      <img src="images/Home1.jpg" alt="My Profile">
+    </div>
+    <div class="split-block__panel reveal">
+      <h2 class="preview-panel__title">My Profile</h2>
+      <p class="preview-panel__desc">
+        The button below leads to my profile page, covering my education,
+        skills, and past experience.
+      </p>
+      <a href="about.html" class="btn-outline">Read More <span class="arrow">→</span></a>
+    </div>
+  </section>
+
+  <!-- ===== Preview block: Hall of Frame ===== -->
+  <section class="split-block">
+    <div class="split-block__panel reveal">
+      <h2 class="preview-panel__title">Hall of Frame</h2>
+      <p class="preview-panel__desc">
+        When you press the button below, you will be able to view the projects
+        I have participated in, as well as my own work.
+      </p>
+      <a href="portfolio.html" class="btn-outline">Read More <span class="arrow">→</span></a>
+    </div>
+    <div class="split-block__media reveal">
+      <img src="images/Home2.jpg" alt="Hall of Frame">
+    </div>
+  </section>
+</main>
+
+<footer class="footer container">
+  <div class="footer__top">
+    <p class="footer__tagline reveal">
+      You can follow and support me on social media here!
+    </p>
+    <div class="footer__contact reveal">
+      <a href="mailto:theetraikhun@gmail.com" class="contact-item"><img class="contact-icon" src="images/icons/email.png" alt="">theetraikhun@gmail.com</a>
+      <a href="tel:0809190855" class="contact-item"><img class="contact-icon" src="images/icons/phone.png" alt="">080-919-0855</a>
+      <span class="contact-item"><img class="contact-icon" src="images/icons/facebook.png" alt="">Theetraikhunj Anpun</span>
+      <a href="https://instagram.com/Th3trx4np" target="_blank" rel="noopener" class="contact-item"><img class="contact-icon" src="images/icons/instagram.png" alt="">@Th3trx4np</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <!-- ชื่อไทยตรงนี้ไม่ได้ใส่เพื่อความสวยงาม แต่ใส่เพื่อให้ Google เจอเวลาคนค้นชื่อภาษาไทย
+         (Google เชื่อข้อความที่มองเห็นจริงบนหน้าเว็บ มากกว่าข้อความใน meta ที่ซ่อนอยู่) -->
+    <span>© <span id="year"></span> Theetraikhun Ruayaree · ธีร์ตรัยคุญช์ รวยอารี</span>
+    <span>Built with HTML, CSS &amp; JS</span>
+  </div>
+</footer>
+
+<a href="#" class="scroll-top" id="scrollTop" aria-label="Back to top">↑</a>
+
+<script src="js/script.js?v=19"></script>
+</body>
+</html>

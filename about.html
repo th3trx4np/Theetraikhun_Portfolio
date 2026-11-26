@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<!-- data-active-lang = ภาษาที่กำลังแสดงอยู่ ('th' หรือ 'en') — js/script.js เป็นคนสลับค่านี้ตอนกดปุ่ม
+     ค่าที่ตั้งไว้ตรงนี้คือภาษาเริ่มต้นตอนเปิดหน้าครั้งแรก -->
+<html lang="th" data-active-lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile | Theetraikhun Ruayaree</title>
+<meta name="description" content="ประวัติการศึกษา ทักษะ และการอบรมของ ธีร์ตรัยคุญช์ รวยอารี (Theetraikhun Ruayaree)">
+<link rel="canonical" href="https://th3trx4np.github.io/Theetraikhun_Portfolio/about.html">
+
+<!-- ===== การ์ดพรีวิวตอนแชร์ลิงก์ (ดูคำอธิบายเต็มใน index.html) ===== -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Theetraikhun Ruayaree">
+<meta property="og:locale" content="th_TH">
+<meta property="og:url" content="https://th3trx4np.github.io/Theetraikhun_Portfolio/about.html">
+<meta property="og:title" content="About Me — Theetraikhun Ruayaree">
+<meta property="og:description" content="ประวัติส่วนตัว การศึกษา และเรื่องเล่าวัยเด็ก ก่อนจะมาเป็นนักพัฒนา AI และหุ่นยนต์">
+<meta property="og:image" content="https://th3trx4np.github.io/Theetraikhun_Portfolio/images/og-card.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Theetraikhun Ruayaree">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About Me — Theetraikhun Ruayaree">
+<meta name="twitter:description" content="ประวัติส่วนตัว การศึกษา และเรื่องเล่าวัยเด็ก ก่อนจะมาเป็นนักพัฒนา AI และหุ่นยนต์">
+<meta name="twitter:image" content="https://th3trx4np.github.io/Theetraikhun_Portfolio/images/og-card.png?v=2">
+<meta name="theme-color" content="#0a0a0a">
+
+<!-- ===== ไอคอนเว็บ (favicon) =====
+     ⚠️ ห้ามกลับไปใช้ href="data:image/svg+xml,..." อีก
+        เบราว์เซอร์แสดงได้ก็จริง แต่ **Google ไม่รองรับ** พอบอตอ่านไม่ได้
+        มันจะเอารูปลูกโลกสีฟ้าธรรมดามาแปะแทนในผลค้นหา (เคยเป็นมาแล้ว)
+        ต้องเป็นไฟล์รูปจริงที่มี URL จริงเท่านั้น
+     ไฟล์พวกนี้สร้างจากสคริปต์ ถ้าจะเปลี่ยนลาย ต้องสร้างใหม่ให้ครบทุกขนาด -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=20">
+</head>
+<body>
+
+<!-- ม่านเปลี่ยนหน้า — เปิดหน้ามาม่านจะจางหายเอง / กดลิงก์แล้วม่านจะกลับมาก่อนเปลี่ยนหน้า -->
+<div class="page-curtain"></div>
+
+<header class="navbar" id="navbar">
+  <div class="navbar__inner container">
+    <a href="index.html" class="navbar__brand">
+      <span class="logo-mark">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor">
+          <path d="M24 4L42 14V34L24 44L6 34V14L24 4Z" stroke-width="2"/>
+          <path d="M24 4V24M24 24L42 14M24 24L6 14M24 24V44" stroke-width="2"/>
+        </svg>
+      </span>
+      THEETRAIKHUN
+    </a>
+    <nav class="navbar__nav" id="navMenu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link active">My Profile</a>
+      <a href="portfolio.html" class="nav-link">Hall of Frame</a>
+    </nav>
+    <button class="navbar__toggle" id="navToggle" aria-label="เปิดเมนู">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="container page-header page-header--tight">
+    <p class="page-header__eyebrow reveal">My Profile</p>
+    <h1 class="page-header__title reveal">About Me</h1>
+    <p class="page-header__desc reveal" data-lang="th">
+      ประวัติการศึกษา ทักษะ และการอบรมที่ผ่านมาของผม
+    </p>
+    <p class="page-header__desc reveal" data-lang="en">
+      My education, skills, and the training I've been through
+    </p>
+
+    <!-- ปุ่มเปลี่ยนภาษา TH / EN -->
+    <div class="lang-switch reveal" id="langSwitch">
+      <button type="button" class="lang-btn" data-set-lang="th">TH</button>
+      <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about" class="container section">
+    <h2 class="section__title reveal">Introduction</h2>
+    <div class="about__grid">
+      <p class="about__text reveal" data-lang="th">
+        &emsp;&emsp;&emsp;ผม<strong>ธีร์ตรัยคุญช์ รวยอารี</strong> เป็นคนคิดรอบคอบคิดอย่างเหตุผล ชอบเรียนรู้สิ่งใหม่ที่ไม่เคยลอง
+        ผมมีประสบการณ์จากการนำเสนองานวิจัยในงานระดับนานาชาติ การแข่งขันระดับประเทศและภูมิภาค
+        มีความหลงใหลในคอมพิวเตอร์และเทคโนโลยี คืออีกหนึ่งสิ่งที่ผมมี ผมเคยเข้าร่วมการอบรมการฝึกเขียนโค้ดสำหรับบอร์ดMicro controller และถูกคัดเลือกเป็นตัวแทนนักเรียนไปนำเสนอผลงานหุ่นยนต์ต่างสถานที่
+        มีประสบการณ์การสร้างเกมในวัยเด็กที่หลงไหลชื่นชอบ และได้ลงมือทำจิงๆ ขอเล่าเรื่องวัยเด็กของผมให้ฟังสักหน่อยครับ ก่อนจะเดินทางมาถึงตรงนี้
+      </p>
+      <p class="about__text reveal" data-lang="en">
+        &emsp;&emsp;&emsp;I'm <strong>Theetraikhun Ruayaree</strong>I consider myself a thoughtful, rational thinker with an endless curiosity for stepping into unfamiliar territory and learning new things.
+        Over the years, I’ve had the opportunity to present research on an international stage and compete at both regional and national levels.
+        A deep passion for technology and computing has always driven me forward. I’ve trained in microcontroller programming and was selected as a student representative to showcase robotics projects at external venues. 
+        But looking back, this journey actually took root in my childhood—sparked by a love for video games that motivated me to get my hands dirty and build my own. Before we get to where I am today, let me take you back to how it all began.
+      </p>
+
+      <div class="edu-timeline reveal">
+        <div class="edu-item">
+          <div class="edu-dot"></div>
+          <div class="edu-info">
+            <span class="edu-level">Primary School [P1-M3]</span>
+            <h4>Saint Mary School</h4>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-dot"></div>
+          <div class="edu-info">
+            <span class="edu-level">Secondary School [M4-6]</span>
+            <h4>The Demonstration School of Bansomdejchaopraya Rajabhat University</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Childhood story -->
+  <section id="childhood" class="container section">
+    <div class="childhood__grid">
+      <div class="childhood__media reveal">
+        <img src="images/Auto-slide/1.jpg" alt="Theetraikhun's childhood" class="childhood-slide is-active">
+        <img src="images/Auto-slide/2.jpg" alt="Theetraikhun's childhood" class="childhood-slide">
+      </div>
+      <!-- คอลัมน์ขวา: ข้อความอยู่กลาง + ปุ่มปักไว้ก้นคอลัมน์
+           คอลัมน์นี้สูงเท่ารูปทางซ้าย ปุ่มจึงอยู่ระดับเดียวกับขอบล่างของรูปพอดี -->
+      <div class="childhood__col">
+      <p class="childhood__text reveal" data-lang="th">
+        &emsp;&emsp;&emsp;&emsp;ตั้งแต่เด็กผมเป็นคนที่ชอบเล่นเกมมาก เวลาว่างๆไม่มีอะไรทำก็มักจะเล่นเกมอยู่ประจำ 
+        จนแม่ผมได้ลองหากกิจกรรมให้ผมทำเช่น เล่นดนตรีเล่นกีฬาต่างๆ เพื่อหาเวลาว่างๆของผมให้เกิดประโยชน์ที่สุดครับ จึงทำให้ผมเกิดความสงสัยว่า
+        เกมแต่ละเกมสร้างขึ้นยังไงยากขนาดไหน มันคือจุดเล็กๆที่ทำให้ผมเริ่มมีความสนใจในการลองสร้างเกมเล็กๆในวัยเด็กของผมกับเพื่อน
+        พอเริ่มโตขึ้นผมก็ได้ฝึกและฟังอบรมเกี่ยวกับการสอนการทำระบบและเขียนโค้ดอย่างจริงจังพอได้ลองลงมือทำจริง
+        มันทำให้ผมเกิดความชอบและความอยากรู้ว่าสิ่งต่างๆว่าตัวทำงานยังไง ผมเริ่มสนุกกับมันจากการสร้างและเล่นเกมของผมเอง ผมรู้สึกสนุกและตื่นเต้นไปในตัว
+        จนผมรู้ว่าผมชอบอะไรและมีความฝันว่าอยากทำอะไร ผมโชคดีที่มีคนรู้จักทำงานเกี่ยวกับการเขียนโค้ดทำระบบในคอมพิวเตอร์ ทำให้ผมได้มีโอกาสไปเรียนรู้และได้ลงมือทำแบบจริงๆ
+        ผมได้ลองถูกลองผิด และได้ลองในสิ่งที่ไม่เคยและไม่กล้าลอง มันทำให้ผมรู้ว่าบางทีการได้ทำอะไรใหม่ๆก็ไม่ได้น่ากลัวอย่างที่คิด
+        แน่นอนว่าทุกอย่างจะไม่ราบรื่นขนาดนี้ถ้าไม่ได้การซัพพอร์ตจากครอบครัวและคนรอบข้างของผม ทั้งหมดนี้คือสิ่งที่ทำให้ผมเป็นผมในทุกวันนี้ครับ
+    
+      </p>
+      <p class="childhood__text reveal" data-lang="en">
+        &emsp;&emsp;&emsp;&emsp;Growing up, I was always an avid gamer.Whenever I had free time, playing games was my go-to.
+        Seeing that, my mom tried introducing me to other hobbies—like music and sports—hoping I’d spend my time more productively.
+        But it actually sparked my curiosity: how are games really made, and just how difficult is it? 
+        That tiny question was what drove me and my friends to try building simple little games of our own as kids.
+        As I got older, I started taking it more seriously by attending workshops and learning about coding and system development.
+        Once I got hands-on experience, I fell in love with figuring out how things work under the hood.
+        Building games and then playing them myself was both fun and exciting, and that was the moment I realized what I truly love and what my dream is.
+        I was fortunate enough to know someone working in software and system development, which gave me the chance to learn and gain real-world experience.
+        Through trial and error, I dared to try things I’d never had the courage to try before, and I realized that stepping into the unknown isn't as scary as it seems.
+
+      </p>
+
+        <a href="index.html" class="btn-outline about-back-btn">← Back to Home</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer container">
+  <div class="footer__top">
+    <p class="footer__tagline reveal">
+      You can follow and support me on social media here!
+    </p>
+    <div class="footer__contact reveal">
+      <a href="mailto:hspg.pan@gmail.com" class="contact-item"><img class="contact-icon" src="images/icons/email.png" alt="">Theetraikhun@gmail.com</a>
+      <a href="tel:0809190855" class="contact-item"><img class="contact-icon" src="images/icons/phone.png" alt="">080-919-0855</a>
+      <span class="contact-item"><img class="contact-icon" src="images/icons/facebook.png" alt="">Theetraikhunj Anpun</span>
+      <a href="https://instagram.com/th3trx4np" target="_blank" rel="noopener" class="contact-item"><img class="contact-icon" src="images/icons/instagram.png" alt="">@th3trx4np</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span id="year"></span> Theetraikhun Ruayaree</span>
+    <span>Built with HTML, CSS &amp; JS</span>
+  </div>
+</footer>
+
+<a href="#" class="scroll-top" id="scrollTop" aria-label="กลับขึ้นบนสุด">↑</a>
+
+<script src="js/script.js?v=19"></script>
+</body>
+</html>
