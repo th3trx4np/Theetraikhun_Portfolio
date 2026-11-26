@@ -67,7 +67,7 @@ const PROJECTS = [
     images: [
       'images/projects/innovedex-2026-regional/1.jpg',
       'images/projects/innovedex-2026-regional/2.jpg',
-      'images/projects/innovedex-2026-regional/3.jpg',
+      'images/projects/innovedex-2026-regional/3 (2).jpg',
       'images/projects/innovedex-2026-regional/4.jpg',
       'images/projects/innovedex-2026-regional/5.jpg'
     ]
@@ -93,9 +93,8 @@ const PROJECTS = [
     title: 'การอบรม KM STEM-Digital หุ่นยนต์โปรแกรม(Coding Robot) ปี 2568:Arduino',
     category: 'University-wide trainning',
     group: 'mainframe',
-    date: 'วันที่ 28 พฤศจิกายน 2568 · ศูนย์คอมพิวเตอร์ คณะวิศวกรรมศาสตร์ มจพ. ชั้น7อาคาร88,King Mongkut's University of Technology North Bangkok',
-    description: 'ได้เข้าร่วมอบรมเชิงปฎิบัติการด้าน STEM Education และ Digital Literacy โดยได้เรียนรู้การเขียนโปรแกรมและควบคุมหุ่นยนต์ไมโครคอนโทรเลอร์ บอร์ดArduino'
-    descriptionEn:
+    date: 'วันที่ 28 พฤศจิกายน 2568 · ศูนย์คอมพิวเตอร์ คณะวิศวกรรมศาสตร์ มจพ. ชั้น7อาคาร88,King Mongkut\'s University of Technology North Bangkok',
+    description: 'ได้เข้าร่วมอบรมเชิงปฎิบัติการด้าน STEM Education และ Digital Literacy โดยได้เรียนรู้การเขียนโปรแกรมและควบคุมหุ่นยนต์ไมโครคอนโทรเลอร์ บอร์ดArduino',
     images: [
        'images/projects/KM STEM-Digital/1.jpg',
       'images/projects/KM STEM-Digital/2.jpg',
@@ -103,46 +102,43 @@ const PROJECTS = [
       'images/projects/KM STEM-Digital/4.jpg',
       'images/projects/KM STEM-Digital/5.jpg'
     ]
-  }
+  },
   {
     slug: 'SIET Ladkrabang',
     title: 'เข้าร่วมการฟังอบรมสัมมนาเชิงวิการ AI กับการประยุกต์ใช้ในงานออกแบบ (AI x Design)',
     category: 'University-wide trainning',
     group: 'mainframe',
-    date: 'วันที่ 22 มีนาคม 2569 · ณ ห้องประชุมแก้วเจ้าจอมคุรทหารลาดกระบัง,King Mongkut's Institute of Technology Ladkrabang',
-    description: 'ผ่านการอบรม'
-    descriptionEn:
-    images: ['images/projects/SIET x KMITL/1.jpg',
+    date: 'วันที่ 22 มีนาคม 2569 · ณ ห้องประชุมแก้วเจ้าจอมคุรทหารลาดกระบัง,King Mongkut\'s Institute of Technology Ladkrabang',
+    description: 'ผ่านการอบรม',
+    images: ['images/projects/SIET x KMITL/1.png',
       'images/projects/SIET x KMITL/2.jpg',
       'images/projects/SIET x KMITL/3.jpg']
-  }   
+  },
   {
     slug: 'OCB x BSRU x SATIT BSRU',
     title: 'การเรียนรู้และฝึกปฎิบัติเบื้องต้นเกี่ยวกับเทคโนโลยี AR/VR เทคโนโลยีAI และการประยุกต์ใช้งานผ่านอุปกรณ์เสมือนจริง',
     category: 'University-wide trainning',
     group: 'mainframe',
     date: 'วันที่ 1 กรกฎาคม 2568 · สำนักงานคอมพิวเตอร์ OCB,Satit BRU,Bansomdejchaoprya University',
-    description: 'ผ่านการอบรม'
-    descriptionEn:
+    description: 'ผ่านการอบรม',
     images: [
-      'images/projects/OCB x SatitBSRU/1.jpg'
+      'images/projects/OCB x SatitBSRU/4B70B5CC-9094-4B60-83C7-691E7103A597.jpg'
     ]
-  }
+  },
   {
     slug: 'Gown Gear Festival',
     title: 'งานมหกรรมกาวน์-เกียร์ 2568',
     category: 'University-wide trainning',
     group: 'mainframe',
     date: 'วันที่ 18-19 ตุลาคม 2568 · ศูนย์อบรม มหาวิทยาลัยธรรมศาสตร์ รังสิต จังหวัดปทุมธานี. Thammasat University',
-    description: 'ผ่านการอบรม'
-    descriptionEn:
+    description: 'ผ่านการอบรม',
     images: [
       'images/projects/Gown Gear TU/1.jpg',
       'images/projects/Gown Gear TU/2.jpg',
       'images/projects/Gown Gear TU/3.jpg',
       'images/projects/Gown Gear TU/4.jpg',
     ]
-  }
+  },
 
 
 //========================= Other skills ==========================
@@ -171,9 +167,9 @@ const PROJECTS = [
     description: 'ได้รับคัดเลือกเป็นนักดนตรีตัวแทนโรงเรียน เข้าร่วมเล่นดนตรีในงานสาธิตราชภัฎวิชาการ ในตำแหน่งนักร้องและเครื่องเป่าทรัมเป็ต เพื่อสร้างความบันเทิงและบรรยากาศให้แก่ผู้เข้าร่วมงาน กับทางสาธิตมหาวิทยาลัยราชภัฎกาญจนบุรี',
     descriptionEn: "I was chosen to represent my school as a musician at the Rajabhat Demonstration Academic Fair. Performing both as a lead singer and trumpeter alongside Kanchanaburi Rajabhat University Demonstration School, I helped bring energy to the event and create an engaging atmosphere for all attendees",
     images: [
-      'images/projects/Satit academic matter/1.jpg'
-      'images/projects/Satit academic matter/2.jpg'
-      'images/projects/Satit academic matter/3.jpg'
+      'images/projects/Satit academic matter/1.jpg',
+      'images/projects/Satit academic matter/2.jpg',
+      'images/projects/Satit academic matter/3.jpg',
       'images/projects/Satit academic matter/4.jpg'
     ]
   },
@@ -186,12 +182,12 @@ const PROJECTS = [
     description: 'ได้รับคัดเลือกเป็นตัวแทนนักกีฬาโรงเรียน เข้าร่วมการแข่งขันบาสเกตบอล โดยผมมีส่วนร่วมในการวางแผนและกำหนดระบบการเล่นของทีม ในตำแหน่งตัวจริง และนำทีมคว้าชัยจนได้รางวัลอันดับที่2',
     descriptionEn: "Selected as a school athlete representative for the basketball tournament, starting in the main lineup and actively contributing to team tactics and game strategies, ultimately leading the team to a runner-up finish (2nd place).",
     images: [
-      'images/projects/Satit Samphan Games/1.jpg'
-      'images/projects/Satit Samphan Games/2.jpg'
-      'images/projects/Satit Samphan Games/3.jpg'
+      'images/projects/Satit Samphan Games/1.jpg',
+      'images/projects/Satit Samphan Games/2.jpg',
+      'images/projects/Satit Samphan Games/3.jpg',
       'images/projects/Satit Samphan Games/4.jpg'
     ]
-  }
+  },
   {
     slug: 'CHECK BALL PLAY LOUD 3x3 BASKETBALL',
     title: 'การแข่งขันบาสเกตบอล CHECK BALL-PLAYLOUD 3x3 BASKETBALL',
@@ -201,12 +197,11 @@ const PROJECTS = [
     description: 'ได้รับรางวัลรองชนะเลิศอันดับที่2และ500บาท เข้าร่วมการแข่งขันบาสเกตบอลประเภท3x3(ชาย) รุ่นอายุ17ปี โดยผมได้รับหน้าที่ในการวางแผนทีม ในตำแหน่งตัวจริง',
     descriptionEn: "Won 3rd place (2nd runner-up) and a ฿500 cash prize in the U17 Boys 3x3 Basketball Tournament as a starting player and team strategist.",
     images: [
-      'images/projects/Satit Samphan Games/1.jpg'
-      'images/projects/Satit Samphan Games/2.jpg'
-      'images/projects/Satit Samphan Games/3.jpg'
-      'images/projects/Satit Samphan Games/4.jpg'
+      'images/projects/BASKETBALL 3x3 PLAYLOUD/1.jpg',
+      'images/projects/BASKETBALL 3x3 PLAYLOUD/2.jpg',
+      'images/projects/BASKETBALL 3x3 PLAYLOUD/4.jpg'
     ]
-  }
+  },
   {
     slug: 'School Band Drummer',
     title: 'นักดนตรีของโรงเรียน',
@@ -216,14 +211,14 @@ const PROJECTS = [
     description: 'เป็นนักดนตรีของโรงเรียน ในตำแหน่งหัวหน้าวงดนตรี เล่นกลองชุดและออกแสดงดนตรีในกิจกรรมต่างๆของโรงเรียนทั้งในและนอกสถานที่ จากการฝึกซ้อมตั้งอายุ12-18ปี จากประสบการณ์ดังกล่าวช่วยฝึกฝนให้ผมมีวินัย ความรับผิดชอบ ความอดทนและพร้อมทำงานร่วมกับคนอื่นใต้สภาวะความกดดัน อีกทั้งยังการรับฟังความคิดเห็นของคนอื่น ปรับตัวและแก้ไขปัญหาเฉพาะหน้าเมื่อต้องปฎิบัติงานจริง ผมสามารถนำทะกาะเหล่านี้ไปประยุกต์ใช้ในการศึกษาต่อในระดับมหาวิทยาลัย และมุ่งมั่นพัฒนาต่อเนื่องครับ',
     descriptionEn: "Serving as the band leader and drummer for school performances both on and off campus from age 12 to 18 has deeply shaped who I am today. Years of rigorous practice have instilled in me strong discipline, accountability, resilience, and the ability to collaborate effectively under high-pressure conditions. Furthermore, this role has taught me to actively listen to others, adapt quickly, and solve unexpected problems on the fly. I am eager to apply these core skills to my university studies and remain fully committed to continuous self-improvement.",
     images: [
-      'images/projects/Satit Samphan Games/1.jpg'
-      'images/projects/Satit Samphan Games/2.jpg'
-      'images/projects/Satit Samphan Games/3.jpg'
-      'images/projects/Satit Samphan Games/4.jpg'
-      'images/projects/Satit Samphan Games/5.jpg'
-      'images/projects/Satit Samphan Games/6.jpg'
-      'images/projects/Satit Samphan Games/7.jpg'
-      'images/projects/Satit Samphan Games/8.jpg'
+      'images/projects/School Band Drummer/1.jpg',
+      'images/projects/School Band Drummer/2.jpg',
+      'images/projects/School Band Drummer/3.jpg',
+      'images/projects/School Band Drummer/4.jpg',
+      'images/projects/School Band Drummer/5.jpg',
+      'images/projects/School Band Drummer/6.jpg',
+      'images/projects/School Band Drummer/7.jpg',
+      'images/projects/School Band Drummer/8.jpg'
     ]
   }
   /*

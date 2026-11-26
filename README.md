@@ -1,6 +1,6 @@
 # เว็บพอร์ตของธีร์ตรัยคุญช์ (Theetraikhun Ruayaree)
 
-**🔗 เปิดเว็บจริง: https://theetraikhun.github.io/theetraikhun-portfolio/**
+**🔗 เปิดเว็บจริง: https://th3trx4np.github.io/Theetraikhun_Portfolio/**
 
 เว็บพอร์ตโฟลิโอส่วนตัวของ **ธีร์ตรัยคุญช์ รวยอารี (Theetraikhun Ruayaree)** —
 ผลงานด้าน AI, Chatbot, หุ่นยนต์ และระบบสมองกลฝังตัว
@@ -102,7 +102,7 @@
 |---|---|
 | `file:///C:/Users/...` | ❌ ไม่เล่น |
 | `http://127.0.0.1:5500/...` (Live Server) | ✅ เล่นได้ |
-| `https://theetraikhun.github.io/...` (เว็บจริง) | ✅ เล่นได้ |
+| `https://th3trx4np.github.io/...` (เว็บจริง) | ✅ เล่นได้ |
 
 **บนเว็บจริงไม่มีปัญหานี้เลย** เพราะมีชื่อโดเมนถูกต้อง
 *(ส่วนคลิปที่เป็นไฟล์ `.mp4` เก็บในเว็บเอง เล่นได้ทุกวิธีรวมถึงดับเบิลคลิก)*
@@ -334,7 +334,7 @@ paper: 'files/papers/nclist2024-paper.pdf',
 **3. ใส่ URL กลับใน `sitemap.xml`**
 ```xml
 <url>
-  <loc>https://theetraikhun.github.io/theetraikhun-portfolio/mywork.html</loc>
+  <loc>https://th3trx4np.github.io/Theetraikhun_Portfolio/mywork.html</loc>
   <lastmod>2026-08-02</lastmod>
   <priority>0.9</priority>
 </url>
@@ -385,7 +385,7 @@ paper: 'files/papers/nclist2024-paper.pdf',
 **แล้วอย่าลืมเพิ่มบรรทัดนี้ใน `sitemap.xml`** (เปลี่ยน `seat-cover` เป็น slug ของคุณ):
 
 ```xml
-<url><loc>https://theetraikhun.github.io/theetraikhun/project.html?slug=seat-cover</loc><lastmod>2026-08-02</lastmod><priority>0.8</priority></url>
+<url><loc>https://th3trx4np.github.io/Theetraikhun_Portfolio/project.html?slug=seat-cover</loc><lastmod>2026-08-02</lastmod><priority>0.8</priority></url>
 ```
 
 ลืมก็ไม่พัง แค่ Google จะรู้จักหน้านั้นช้ากว่าเดิม
@@ -851,7 +851,7 @@ matchMedia('(prefers-reduced-motion: reduce)').matches
 ### ⚠️ ถ้าย้ายเว็บไปโดเมนอื่น ต้องแก้ตรงนี้ด้วย
 `og:image` กับ `og:url` **ต้องเป็น URL เต็ม** (ขึ้นต้นด้วย `https://`) ใส่ path สั้นๆ อย่าง `images/og-card.jpg` ไม่ได้
 เพราะระบบพรีวิวของ LINE/Facebook มาดึงรูปจากภายนอก มันไม่รู้ว่าเว็บเราอยู่ไหน
-ถ้าย้ายโดเมน ให้ค้นหาคำว่า `theetraikhun.github.io` ในไฟล์ `.html` ทั้ง 4 ไฟล์ แล้วเปลี่ยนให้ครบทุกจุด
+ถ้าย้ายโดเมน ให้ค้นหาคำว่า `th3trx4np.github.io` ในไฟล์ `.html` ทั้ง 4 ไฟล์ แล้วเปลี่ยนให้ครบทุกจุด
 
 ### แชร์แล้วยังขึ้นการ์ดเก่า / ไม่ขึ้นรูป ทำยังไง
 พวก LINE กับ Facebook มันจำการ์ดเดิมไว้ (cache) นานเป็นวัน แก้แล้วไม่เห็นเปลี่ยนทันทีเป็นเรื่องปกติ
@@ -899,7 +899,7 @@ matchMedia('(prefers-reduced-motion: reduce)').matches
 ถ้าจำไม่ได้ว่าข้อความอยู่ตรงไหน เปิดไฟล์ที่เกี่ยวข้องแล้วกด **Ctrl+F** ค้นด้วยคำว่า "ค้นหาด้วยคำว่า" ด้านล่างนี้ จะกระโดดไปเจอเลย
 
 **หน้าแรก (`index.html`)**
-- ชื่อใหญ่ "Mr. Panyakorn Singhadoung" → ค้นหาด้วยคำว่า `hero-panel__name`
+- ชื่อใหญ่ "Mr. Theetraikhun Ruayaree" → ค้นหาด้วยคำว่า `hero-panel__name`
 - คำโปรยใต้ปุ่มไปหน้า Hall of Frame กับ My Profile → ค้นหาด้วยคำว่า `preview-panel__desc` (มี 2 จุด จุดแรกคือ Hall of Frame จุดที่สองคือ My Profile)
 - ข้อความท้ายเว็บ (footer) → ค้นหาด้วยคำว่า `footer__tagline`
 
@@ -941,7 +941,7 @@ matchMedia('(prefers-reduced-motion: reduce)').matches
 - คำโปรยใต้หัวข้อ → ค้นหาด้วยคำว่า `.page-header__desc`
 
 **หน้าแรก (`index.html`)**
-- ชื่อ "Mr. Panyakorn Singhadoung" บรรทัดเล็ก/บรรทัดใหญ่ → ค้นหาด้วยคำว่า `.line-sm` และ `.line-lg`
+- ชื่อ "Mr. Theetraikhun Ruayaree" บรรทัดเล็ก/บรรทัดใหญ่ → ค้นหาด้วยคำว่า `.line-sm` และ `.line-lg`
 - คำโปรยใต้ชื่อ → ค้นหาด้วยคำว่า `.hero-panel__tagline`
 - หัวข้อการ์ดพรีวิว (Hall of Frame / My Profile) → ค้นหาด้วยคำว่า `.preview-panel__title`
 - คำโปรยการ์ดพรีวิว → ค้นหาด้วยคำว่า `.preview-panel__desc`
@@ -993,10 +993,10 @@ matchMedia('(prefers-reduced-motion: reduce)').matches
    - เลือก **Public** (ต้องเป็น Public ถ้าใช้บัญชีฟรี ไม่งั้น GitHub Pages จะใช้ไม่ได้)
    - **อย่า** ติ๊ก "Add a README file" / .gitignore / license (เพราะในเครื่องมีอยู่แล้ว จะตีกัน)
    - กด **Create repository**
-3. หน้าถัดไปจะโชว์ URL ของ repo เช่น `https://github.com/<ชื่อผู้ใช้>/theetraikhun-portfolio.git` — copy เก็บไว้
+3. หน้าถัดไปจะโชว์ URL ของ repo เช่น `https://github.com/<ชื่อผู้ใช้>/Theetraikhun_Portfolio.git` — copy เก็บไว้
 4. เปิด **Git Bash** หรือ **Terminal** ที่โฟลเดอร์นี้ แล้วรัน 2 คำสั่งนี้ (เปลี่ยน URL เป็นของคุณ):
 ```bash
-git remote add origin https://github.com/<ชื่อผู้ใช้>/panyakorn-portfolio.git
+git remote add origin https://github.com/<ชื่อผู้ใช้>/Theetraikhun_Portfolio.git
 git push -u origin main
 ```
    - ครั้งแรกจะให้ล็อกอิน GitHub ให้ล็อกอินตามปกติ
@@ -1004,7 +1004,7 @@ git push -u origin main
    - ช่อง Source เลือก **Deploy from a branch**
    - Branch เลือก **main** และโฟลเดอร์เลือก **/ (root)** → กด **Save**
 6. รอ 1-2 นาที รีเฟรชหน้า Pages จะเห็นลิงก์เว็บโผล่มา:
-   `https://<ชื่อผู้ใช้>.github.io/theetraikhun-portfolio/` ← เอาลิงก์นี้ส่งให้เพื่อนได้เลย
+   `https://<ชื่อผู้ใช้>.github.io/Theetraikhun_Portfolio/` ← เอาลิงก์นี้ส่งให้เพื่อนได้เลย
 
 ### ทุกครั้งที่แก้เว็บเสร็จ แล้วอยากให้เว็บจริงอัปเดต
 รัน 3 คำสั่งนี้ที่โฟลเดอร์นี้ (Git Bash / Terminal):
@@ -1047,7 +1047,7 @@ Google จะไม่มีทางเจอเองเลย ต้องไ
 
 1. เข้า **[Google Search Console](https://search.google.com/search-console)** → ล็อกอินด้วย Gmail
 2. กด **Add property** → เลือกช่อง **URL prefix** (ช่องขวา ไม่ใช่ Domain) → ใส่
-   `https://theetraikhun.github.io/theetraikhun-portfolio/`
+   `https://th3trx4np.github.io/Theetraikhun_Portfolio/`
 3. ยืนยันตัวตนด้วยวิธี **HTML file** → โหลดไฟล์ที่เขาให้มา → เอามาวางในโฟลเดอร์เว็บ → **push ขึ้น GitHub** → รอ 1–2 นาที → กลับไปกด Verify
 
    > **⚠️ "Ownership verification failed" เกือบทุกครั้งมาจากสาเหตุเดียว: ลืม push**
@@ -1061,7 +1061,7 @@ Google จะไม่มีทางเจอเองเลย ต้องไ
 5. ช่องค้นด้านบน (URL Inspection) → วาง URL หน้าแรก → กด **Request Indexing**
 
 เสร็จแล้วรอ **3 วัน – 2 สัปดาห์** เช็คความคืบหน้าโดยค้นใน Google ว่า
-`site:theetraikhun.github.io/theetraikhun-portfolio` ถ้าขึ้นแปลว่าติดแล้ว
+`site:th3trx4np.github.io/Theetraikhun_Portfolio` ถ้าขึ้นแปลว่าติดแล้ว
 
 ### ORCID iD (เลขประจำตัวนักวิจัย)
 
@@ -1074,13 +1074,13 @@ Google จะไม่มีทางเจอเองเลย ต้องไ
 
 ### อยากให้ติดอันดับเร็วขึ้น
 Google เชื่อเว็บที่ "มีคนอื่นลิงก์หา" ลองเอาลิงก์เว็บไปวางที่:
-- **GitHub profile** (github.com/theetraikhun → Edit profile → ช่อง Website) — ได้ผลดีเพราะ Google เก็บ GitHub บ่อยมาก
+- **GitHub profile** (github.com/th3trx4np → Edit profile → ช่อง Website) — ได้ผลดีเพราะ Google เก็บ GitHub บ่อยมาก
 - **bio ของ Instagram / Facebook**
 - **ลายเซ็นอีเมล**
 - เว็บโรงเรียน / หน้าประกาศผลการแข่งขัน ถ้าขอได้
 
 ### ⚠️ `robots.txt` ใส่ในโปรเจกต์นี้ไม่มีผล
-GitHub Pages แบบ project site อ่าน `robots.txt` จาก `theetraikhun.github.io/robots.txt`
+GitHub Pages แบบ project site อ่าน `robots.txt` จาก `th3trx4np.github.io/robots.txt`
 ซึ่งอยู่นอกโปรเจกต์นี้ เราคุมไม่ได้ — เลยไม่ได้สร้างไฟล์นี้ไว้ (ไม่ได้ลืม)
 ไม่ต้องกังวล เพราะ **ค่าเริ่มต้นคือให้เก็บทุกหน้าอยู่แล้ว** และ sitemap ส่งตรงผ่าน Search Console ได้เลย
 
@@ -1089,7 +1089,7 @@ GitHub Pages แบบ project site อ่าน `robots.txt` จาก `theetra
 (เปลี่ยน `ชื่อ-slug` เป็นค่า `slug:` ที่ใส่ไว้):
 
 ```xml
-<url><loc>https://theetraikhun.github.io/theetraikhun-portfolio/project.html?slug=ชื่อ-slug</loc><lastmod>2026-08-01</lastmod><priority>0.8</priority></url>
+<url><loc>https://th3trx4np.github.io/Theetraikhun_Portfolio/project.html?slug=ชื่อ-slug</loc><lastmod>2026-08-01</lastmod><priority>0.8</priority></url>
 ```
 
 ถ้าลืม เว็บยังใช้งานได้ปกติทุกอย่าง แค่ Google จะรู้จักหน้านั้นช้ากว่าเดิม
