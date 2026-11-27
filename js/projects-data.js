@@ -55,6 +55,24 @@ const PROJECTS = [
     ]
   },
   {
+    slug: 'IEEE',
+    title: 'RESEACH PROJECT FOR 6th INTERNATIONAL CONFERENCE ON EDUCATIONAL COMMUNICATIONS AND TECHNOLOGY (ICTAECT 2026)',
+    category: ['research', 'INTERNATIONAL'],
+    group: 'mainframe',
+    date: 'วันที่ 1 ธันวาคม 2026 ·That Associational Communications and Teachnology(ThaiAECT)CO-HOST Thailand Cyber University(TCU) TECHNICAL CO-SPONSORSIEEE Education Society·IEEE Education Society Thailand Chapter·IEEE Thailand Section',
+    description: 'โปรเจค EduRAG Insight An Integrated Chatbot and Attendance Reconciliation System for School เริ่มต้นมาจากการที่ทีมของผมสังเกตเห็นว่า ระบบการเช็กชื่อนักเรียนที่เข้าแถวและมาสายของโรงเรียนยังคงใช้กระดาษในการจดบันทึกข้อมูลอยู่ และผมก็นึกขึ้นได้ว่าทางฝ่ายปกครองมีรายชื่อของนักเรียนที่บันทึกอยู่ในไฟล์ Excel อยู่แล้ว ซึ่งผมมีงานก่อนหน้านี้ที่ใช้ AI เข้ามาช่วยในการค้นหาข้อมูล ทำให้ทีมผมนำระบบนั้นมาพัฒนาต่อยอดเพื่อใช้สำหรับการเช็กชื่อ นักเรียนที่มาเข้าแถวและมาสาย โดยมีโครงสร้างการเก็บข้อมูลจากไฟล์ Excel เหมือนกับงานของ WATE ก่อนหน้านี้ สิ่งที่แตกต่างกันคือ ผมเลือกใช้ Chatbot รุ่นที่ใหม่กว่า และเพิ่มระบบที่สามารถอัปเดตข้อมูลได้ตลอดเวลาเมื่ออาจารย์ที่ปรึกษาหรือคณะกรรมการนักเรียนกดบันทึก นอกจากนี้ยังมีการลดการใช้ Token ของ Chatbot โดยการนำคำถามมาตรวจสอบเงื่อนไขก่อน หากพบคำที่ตรงกับที่ตั้งค่าไว้ ระบบจะดึงข้อมูลที่มีอยู่ออกมาตอบได้ทันที่ ทำให้ไม่จำเป็นต้องเสีย Token ในการประมวลผลคำถามเลย สำหรับการอัปโหลดไฟล์ ผมได้พัฒนาระบบตรวจสอบไฟล์ก่อนการอัปโหลดเพื่อเพิ่มความแม่นยำในการตอบคำถาม ตัวอย่างเช่น หากไม่มีการระบุเพศไว้ในไฟล์ ระบบจะพิจารณาจากคำนำหน้านาม โดย นาย คือผู้ชายและ นางสาว คือผู้หญิง เป็นต้น แม้ว่าข้อมูลที่นำมาใช้งานจริงกับทางโรงเรียนจะไม่ได้ใส่ข้อมูลในส่วนของโรคประจำตัวและข้อมูลผู้ปกครองเนื่องจากติดข้อจำกัดด้านกฎหมายความเป็นส่วนตัว แต่ตัวระบบถูกออกแบบมารองรับและสามารถตรวจจับข้อมูลส่วนนี้ได้ โดยผมได้ใช้ข้อมูลจำลองของนักเรียนจำนวน 30 คนในการทดสอบระบบ ซึ่งผลการทดลองพบว่าระบบสามารถตรวจสอบและระบุข้อมูลได้อย่างถูกต้องแม่นยำ ปัจจุบันตัวระบบได้ถูกนำไปทดลองใช้งานจริงภายในโรงเรียนและจัดอยู่ในระดับความพร้อมทางเทคโนโลยี TRL 6 ครับ ตอนนี้ส่ง paper ของงานวิจัยเรียบร้อยแล้วและผ่านเข้างาน conference ระดับนานาชาติปลายปีนี้แล้วครับ โดยเป็นงานที่ร่วมกับหน่วยงาน IEEE ครับ',
+    descriptionEn: '&emsp;&emsp;&emsp;&emsp;EduRAG Insight: An Integrated Chatbot and Attendance Reconciliation System for School Our project started after my team noticed that the school still tracked morning assembly and late arrivals on paper. I remembered that the student affairs office already kept student rosters in Excel files, and since I had previously built an AI-powered information retrieval system, my team decided to build on that foundation for assembly and tardiness attendance. It uses the same Excel data structure as my earlier WATE project, but differs by adopting a newer chatbot model and adding real-time updates whenever homeroom advisors or student council members log entries. We also reduced chatbot token usage by running queries through rule checks first—if a query matches a preset trigger, the system pulls the answer directly without spending tokens on model processing. For file handling, I built a pre-upload validation system to boost response accuracy—for example, inferring gender from Thai titles ("นาย" for male and "นางสาว" for female) when no gender column is provided. Although the live school deployment left out medical conditions and parent contact details due to privacy laws, the system is engineered to support and detect those fields as well. Testing with a simulated dataset of 30 students confirmed that it verifies and identifies data accurately. Today, the system is being piloted in the school at Technology Readiness Level 6 (TRL 6). We have also submitted the research paper and been accepted to present at an international IEEE-affiliated conference later this year.',
+    images: [
+      'images/projects/IEEE/1.jpg',
+      'images/projects/IEEE/2.jpg',
+      'images/projects/IEEE/3.jpg',
+      'images/projects/IEEE/4.jpg',
+      'images/projects/IEEE/5.jpg',
+      'images/projects/IEEE/6.jpg',
+      'images/projects/IEEE/7.jpg'
+    ]
+  },
+  {
     slug: 'innovedex-regional',
     title: 'การแข่งขันหุ่นยนต์อัตโนมัติและปัญญาประดิษฐ์เยาวชน — รอบภาคกลางและภาคตะวันออก (Innovedex2026)',
     category: ['competition', 'regional'],
@@ -67,14 +85,14 @@ const PROJECTS = [
     images: [
       'images/projects/innovedex-2026-regional/1.jpg',
       'images/projects/innovedex-2026-regional/2.jpg',
-      'images/projects/innovedex-2026-regional/3 (2).jpg',
+      'images/projects/innovedex-2026-regional/3.jpg',
       'images/projects/innovedex-2026-regional/4.jpg',
       'images/projects/innovedex-2026-regional/5.jpg'
     ]
   },
   {
     slug: 'PTBK2026',
-    title: 'ให้ความรู้และฝึกบังคับแขนกลหุ่นยนต์แก่น้องๆผ่านการลงมือทำจริง',
+    title: 'SM PTBK2026 นำเสนอผลงานและฝึกบังคับแขนหุ่นยนต์แก่น้องๆผ่าการลงมือทำจริง',
     category: 'Community Outreach',
     group: 'mainframe',
     date: 'วันที่ 10 กันยายน 2026 · Prathomthanbin Kamphaensean School, Nakhon Pathom, Thailand',
@@ -85,18 +103,21 @@ const PROJECTS = [
       'images/projects/PTBK2026/2.jpg',
       'images/projects/PTBK2026/3.jpg',
       'images/projects/PTBK2026/4.jpg',
-      'images/projects/PTBK2026/5.jpg'
+      'images/projects/PTBK2026/5.jpg',
+      'images/projects/PTBK2026/6.jpg',
+      'images/projects/PTBK2026/7.jpg'
     ]
   },
   {
     slug: 'KM STEM-Digital(Coding Robot)2568:Arduino',
-    title: 'การอบรม KM STEM-Digital หุ่นยนต์โปรแกรม(Coding Robot) ปี 2568:Arduino',
+    title: 'KM STEM-Digital หุ่นยนต์โปรแกรม(Coding Robot)2568:Arduino',
     category: 'University-wide trainning',
     group: 'mainframe',
     date: 'วันที่ 28 พฤศจิกายน 2568 · ศูนย์คอมพิวเตอร์ คณะวิศวกรรมศาสตร์ มจพ. ชั้น7อาคาร88,King Mongkut\'s University of Technology North Bangkok',
-    description: 'ได้เข้าร่วมอบรมเชิงปฎิบัติการด้าน STEM Education และ Digital Literacy โดยได้เรียนรู้การเขียนโปรแกรมและควบคุมหุ่นยนต์ไมโครคอนโทรเลอร์ บอร์ดArduino',
+    description: 'ผมได้เข้าร่วมการอบรมเชิงปฏิบัติการด้าน STEM Education และ Digital Literacy โดยได้เรียนรู้การเขียนโปรแกรมและควบคุมระบบหุ่นยนต์ด้วยไมโครคอนโทรลเลอร์ Arduino พร้อมได้รับคำแนะนำจากรุ่นพี่ในมหาวิทยาลัย เกี่ยวกับการเขียนโค้ดและการแก้ไขข้อผิดพลาดระหว่างงาน ผมพบปัญหาหุ่นยนต์เคลื่อนที่ไม่ตรงตามเส้นทางที่กำหนดไว้ในแผนที่และตรวจจับเส้นไม่เจอในบางทีก็หมุนเป็นวงกลม ผมได้เริ่มคิดวิธีการแก้ปัญหาจากการหาต้นเหตุของปัญหา โดยสังเกตว่าหุ่นยนต์ต้องใช้เซนเซอร์วัดค่าแสงในการตรวจจับเส้น ทำให้ผมได้ลองปรับแก้ค่าของแสงและความละเอียดของเซอร์เซอร์ พบว่าหุ่นยนต์สามารถเดินได้ดีขึ้น นอกจากนี้ต้องใช้ความละเอียดค่อนข้อนข้างมาก เนื่องจากต้องวางหุ่นยนต์ให้อยู่ในตำแหน่งเดิมในทุกๆรอบหรือใกล้มากเคียงมากที่สุด ถ้าวางต่างจากเดิมอาจทำการเคลื่อนที่ของหุ่นเปลี่ยนไป และต้องคงแบตเตอรี่ให้เต็มร้อยอยู่ตลอดเพื่อความเสถียรของมอเตอร์ในตัวหุ่น โดยผมแก้ปัญหาโดยการใช้แบตเตอรี่2ก้อนเมื่อใช้ก้อนนึงอีกก้อนนึงจะเอาไปชาร์จเพื่อทำให้พลังงานในแบตอยู่ในปริมาณที่สูงตลอดเวลา งานนี้เป็นงานแรกสำหรับหุ่นเดินตามเส้น ผมได้นำประสบการณ์จากงานนี้นำไปปรับใช้ในงานแข่งต่อๆมาอีกด้วยครับ ',
+    descriptionEn: 'I participated in a STEM education and digital literacy workshop where I learned how to program and control robotic systems using an Arduino microcontroller, with guidance from university mentors on coding and troubleshooting along the way. During the session, I ran into issues where the robot drifted off the designated path on the map, occasionally lost track of the line, or spun in circles. I started troubleshooting by looking for the root cause, noticing that the robot relies on light sensors to detect the line. After calibrating the light thresholds and fine-tuning the sensor sensitivity, the robot moved much more reliably. I also realized the setup requires a high level of precision—placing the robot in the exact same starting position every run (or as close to it as possible), since even slight shifts can alter its movement, and keeping the battery fully charged to maintain consistent motor performance. To solve the power issue, I rotated between two batteries—charging one while using the other so the voltage stayed high throughout. This was my first line-following robot project, and the lessons I picked up here carried over into later competitions.',
     images: [
-       'images/projects/KM STEM-Digital/1.jpg',
+      'images/projects/KM STEM-Digital/1.jpg',
       'images/projects/KM STEM-Digital/2.jpg',
       'images/projects/KM STEM-Digital/3.jpg',
       'images/projects/KM STEM-Digital/4.jpg',
@@ -105,33 +126,37 @@ const PROJECTS = [
   },
   {
     slug: 'SIET Ladkrabang',
-    title: 'เข้าร่วมการฟังอบรมสัมมนาเชิงวิการ AI กับการประยุกต์ใช้ในงานออกแบบ (AI x Design)',
+    title: 'AI x Design KMITL2026',
     category: 'University-wide trainning',
     group: 'mainframe',
     date: 'วันที่ 22 มีนาคม 2569 · ณ ห้องประชุมแก้วเจ้าจอมคุรทหารลาดกระบัง,King Mongkut\'s Institute of Technology Ladkrabang',
-    description: 'ผ่านการอบรม',
-    images: ['images/projects/SIET x KMITL/1.png',
+    description: 'เข้าร่วมการอบรมสัมมนาเชิงวิชาการ เกี่ยวกับการประยุกต์ใช้Aiและเทคโนโลยี ในความคิดสร้างสรรค์และออกแบบผลิตภัณฑ์อุตสาหกรรม หลังจางกการฟังการอบรมและเรียนรู้วิธีใช้งานจากอาจารย์ ผมได้นำความรู้จากการใช้งานเทคโนโลยีAI มาลงมือปฏิบัติพร้อมออกแบบผลิตภัณฑ์เทคโนโลยี ปัญหาของงานนี้คือการออกแบบที่ผิดพลาดเนื่องจากผมใช้งานAIผิดวิธีจึงลองปรับแก้และรับคำแนะนำจากทางอาจารย์ จนสามารถสร้างผลงานที่โดดเด่นและได้รับรางวัลพิเศษจากทางอาจารย์',
+    descriptionEn: 'I attended an academic seminar on applying AI and technology to creative thinking and industrial product design. After listening to the lectures and learning how to use the tools from the instructors, I put those AI techniques into practice to design a tech product. Along the way, I ran into design flaws caused by using the AI tools incorrectly. By adjusting my approach and taking feedback from the instructors, I was able to refine my work into a standout design and earned a special award from them.',
+    images: [
+      'images/projects/SIET x KMITL/1.png',
       'images/projects/SIET x KMITL/2.jpg',
       'images/projects/SIET x KMITL/3.jpg']
   },
   {
     slug: 'OCB x BSRU x SATIT BSRU',
-    title: 'การเรียนรู้และฝึกปฎิบัติเบื้องต้นเกี่ยวกับเทคโนโลยี AR/VR เทคโนโลยีAI และการประยุกต์ใช้งานผ่านอุปกรณ์เสมือนจริง',
+    title: 'การเรียนรู้และฝึกปฎิบัติเบื้องต้นเกี่ยวกับเทคโนโลยี AR/VR และการประยุกต์ใช้งานผ่านอุปกรณ์เสมือนจริง',
     category: 'University-wide trainning',
     group: 'mainframe',
     date: 'วันที่ 1 กรกฎาคม 2568 · สำนักงานคอมพิวเตอร์ OCB,Satit BRU,Bansomdejchaoprya University',
-    description: 'ผ่านการอบรม',
+    description: 'เข้าร่วมการอบรมภาคปฏิบัติการเกี่ยวกับเทคโนโลยีโลกเสมือน ทั้ง Augmented Reality (AR) และ Virtual Reality (VR) โดยได้ทดลองใช้อุปกรณ์จริง และเข้าร่วมกิจกรรมแข่งขันทำภารกิจ ภายใต้คำแนะนำของอาจารย์ ทำให้ผมได้เข้าใจในหลักการทำงานให้เกิดประโยชน์อย่างเหมาะสม พร้อมพัฒนาทักษะการเรียนรู้เดี่ยวกับAR VRและเทคโนโลยีทันสมัยผ่านการลงมือจริง',
+    descriptionEn: 'I participated in a hands-on workshop on immersive technologies, covering both Augmented Reality (AR) and Virtual Reality (VR). I got to test real hardware and compete in mission-based challenges under the guidance of the instructors. This experience helped me understand how these systems work and how to apply them effectively, while building practical skills in AR, VR, and modern tech through direct experience',
     images: [
       'images/projects/OCB x SatitBSRU/4B70B5CC-9094-4B60-83C7-691E7103A597.jpg'
     ]
   },
   {
     slug: 'Gown Gear Festival',
-    title: 'งานมหกรรมกาวน์-เกียร์ 2568',
+    title: 'มหกรรมกาวน์-เกียร์ 2568',
     category: 'University-wide trainning',
     group: 'mainframe',
     date: 'วันที่ 18-19 ตุลาคม 2568 · ศูนย์อบรม มหาวิทยาลัยธรรมศาสตร์ รังสิต จังหวัดปทุมธานี. Thammasat University',
-    description: 'ผ่านการอบรม',
+    description: 'เข้าร่วมอบรมเชิงปฏิบัติการ ได้รับความรู้ทั้งภาคทฤษฎีและปฏิบัติจริงผ่านเวิร์กช็อป ได้รับคำแนะนำจากทั้งอาจารย์และรุ่นพี่ในมหาวิทยาลัย ทำให้ผมได้เรียนรู้แนวทางการศึกษาต่อ ทั้งการเขียนโค้ดรวมถึงวิธีทำงานต่างๆของระบบ และทักษะที่เกี่ยวกับสาขานี้ กิจกรรมนี้ได้ทำให้ผมได้เข้าใจในสายงานนี้มากยิ่งขึ้น ได้ค้นหาเป้าหมายของตัวผมเอง และเตรียมพร้อมสำหรับการศึกษาต่อในระดับมหาวิทยาลัยอย่างแน่นอนครับ',
+    descriptionEn: 'I participated in a hands-on workshop where I gained both theoretical knowledge and practical experience. With guidance from university instructors and mentors, I learned about pathways for higher education, coding, how different systems work, and key skills for the field. This experience helped me understand the career path much better, clarify my own goals, and feel well-prepared for university.',
     images: [
       'images/projects/Gown Gear TU/1.jpg',
       'images/projects/Gown Gear TU/2.jpg',
